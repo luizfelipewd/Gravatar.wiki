@@ -9,7 +9,7 @@ dotnet add package Gravatar
 #### Code
 
 ```csharp
-using Gravatar;
+using LFWDGravatar;
 
 public class MyClass
 {
