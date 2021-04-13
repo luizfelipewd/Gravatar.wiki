@@ -1,0 +1,21 @@
+# How to Use
+
+#### Add Package
+
+```
+dotnet add package Gravatar
+````
+
+#### Code
+
+```csharp
+using Gravatar;
+
+public class MyClass
+{
+    public void myMethod(string email)
+    {
+        var gravatar = email.ToGravatar();
+    }
+}
+````
